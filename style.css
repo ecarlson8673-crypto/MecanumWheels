@@ -24,9 +24,9 @@
     background-color: rgb(200, 200, 200);
     border-style: solid;
     border-color: rgb(0, 0, 0);
-    top: 100px;
 }
 #line {
     stroke: rgb(0, 0, 0);
-    stroke-width: 2;
+    stroke-width: 4;
+    z-index: 1;
 }
