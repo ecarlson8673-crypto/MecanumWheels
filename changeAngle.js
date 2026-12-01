@@ -21,3 +21,16 @@ function moveMouse(event) {
     mouseY = event.clientY;
     document.getElementById("ex").innerHTML = mouseX + " " + mouseY;
 }
+
+// change the angle is the mouse is down
+setInterval(changeAngle, 50);
+function changAngle() {
+    if (mouseDown == true) {
+        // set the center of the circle as (0, 0)
+        let centerX = mouseX - 95;
+        let centerY = mouseY - 95;
+
+        document.getElementById("line").setAttribute("x2", mouseX);
+        document.getElementById("line").setAttribute("y2", mouseY);
+    }
+}
