@@ -6,7 +6,7 @@
     height: 200px;
     background-color: rgb(200, 200, 200);
     border-style: solid;
-    border-width: 5px;
+    border-width: 10px;
     border-color: rgb(0, 0, 0);
 }
 #wheelContainer {
@@ -25,6 +25,7 @@
     background-color: rgb(200, 200, 200);
     border-style: solid;
     border-color: rgb(0, 0, 0);
+    z-index: -1;
 }
 #line {
     stroke: rgb(0, 0, 0);
