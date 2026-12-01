@@ -2,8 +2,9 @@
 document.addEventListener("mousedown", changeAngle);
 function changeAngle() {
     // get the position of the mouse relative to the circle
-
-    document.getElementById("ex").innerHTML = "down";
+    if (mouseX > 20 && mouseX < 170 && mouseY > 20 && mouseY < 170) {
+        document.getElementById("ex").innerHTML = "down";
+    }
 }
 
 // track the position of the mouse
