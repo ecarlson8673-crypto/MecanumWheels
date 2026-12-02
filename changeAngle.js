@@ -31,7 +31,7 @@ function changeAngle() {
         document.getElementById("line").setAttribute("x2", centerX + 75);
         document.getElementById("line").setAttribute("y2", centerY + 75);
 
-        angle = Math.atan2(centerX + 150, -(centerY + 150));
+        angle = Math.atan2(centerX, -centerY);
         speed = Math.hypot(centerX, centerY);
 
         // scale speed so that it does not exceed 100% (1)
