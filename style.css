@@ -1,7 +1,7 @@
 #robot {
     position: absolute;
-    left: calc(50% - 100px);
-    top: calc(50% - 100px);
+    left: calc(50% - 105px);
+    top: calc(50% - 105px);
     width: 200px;
     height: 200px;
     background-color: rgb(200, 200, 200);
