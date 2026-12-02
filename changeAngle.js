@@ -31,8 +31,8 @@ function changeAngle() {
         document.getElementById("line").setAttribute("x2", centerX);
         document.getElementById("line").setAttribute("y2", centerY);
 
-        angle = Math.atan2(centerX, centerY);
-        speed = Math.hypot(centerX, centerY);
+        angle = Math.atan2(centerX - 75, centerY - 75);
+        speed = Math.hypot(centerX - 75, centerY - 75);
 
         document.getElementById("ex").innerHTML = angle + " " + speed;
     }
