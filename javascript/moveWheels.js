@@ -21,6 +21,7 @@
         line.setAttribute("y2", `${FL[i][3]}`);
         line.id = `FL${i}`;
         document.getElementById("FL").appendChild(line);
+        document.getElementById("ex").innerHTML = "worked";
     }
 
     y1 = 0;
