@@ -36,8 +36,8 @@
 
 #FL {
     position: absolute;
-    left: 0px;
-    top: 0px;
+    left: 250px;
+    top: 250px;
 }
 .wheelLines {
     stroke: rgb(0, 0, 0);
