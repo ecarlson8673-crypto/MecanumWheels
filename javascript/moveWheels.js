@@ -7,12 +7,12 @@
     let BR = [];
 
     // add the lines to the svg containers
-    let y1 = -25;
+    let y1 = -50;
     let y2 = 0;
     for (let i = 0; i < 9; i++) {
         let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
         line.classList.add("wheelLines");
-        FL[i] = [0, y1, 25, y2];
+        FL[i] = [0, y1, 50, y2];
         y1 += 15;
         y2 += 15;
         line.setAttribute("x1", FL[i][0]);
@@ -24,11 +24,11 @@
     }
 
     y1 = 0;
-    y2 = -25;
+    y2 = -50;
     for (let i = 0; i < 9; i++) {
         let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
         line.classList.add("wheelLines");
-        FR[i] = [0, y1, 25, y2];
+        FR[i] = [0, y1, 50, y2];
         y1 += 15;
         y2 += 15;
         line.setAttribute("x1", FR[i][0]);
@@ -39,12 +39,12 @@
         document.getElementById("FR").appendChild(line);
     }
 
-    y1 = -25;
+    y1 = -50;
     y2 = 0;
     for (let i = 0; i < 9; i++) {
         let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
         line.classList.add("wheelLines");
-        BR[i] = [0, y1, 25, y2];
+        BR[i] = [0, y1, 50, y2];
         y1 += 15;
         y2 += 15;
         line.setAttribute("x1", BR[i][0]);
@@ -56,11 +56,11 @@
     }
 
     y1 = 0;
-    y2 = -25;
+    y2 = -50;
     for (let i = 0; i < 9; i++) {
         let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
         line.classList.add("wheelLines");
-        BL[i] = [0, y1, 25, y2];
+        BL[i] = [0, y1, 50, y2];
         y1 += 15;
         y2 += 15;
         line.setAttribute("x1", BL[i][0]);
