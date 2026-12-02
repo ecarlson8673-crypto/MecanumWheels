@@ -31,11 +31,14 @@ function changeAngle() {
         document.getElementById("line").setAttribute("x2", centerX);
         document.getElementById("line").setAttribute("y2", centerY);
 
-        angle = Math.atan2(centerY - 75, centerX - 75);
+        angle = Math.atan2(-centerX - 75, -centerY - 75);
         speed = Math.hypot(centerX - 75, centerY - 75);
 
         // scale speed so that it does not exceed 100% (1)
         speed = speed / 75;
+        if (speed > 1) {
+            speed = 1;
+        }
 
         document.getElementById("ex").innerHTML = angle + " " + speed;
     }
