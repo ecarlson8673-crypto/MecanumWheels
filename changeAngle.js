@@ -23,16 +23,16 @@ function moveMouse(event) {
 setInterval(changeAngle, 50);
 function changeAngle() {
     if (mouseDown == true) {
-        // set the center of the circle as (0, 0)
-        let centerX = mouseX - 20;
-        let centerY = mouseY - 20;
+        // mouse compared to the center of the circle as (0, 0)
+        let centerX = mouseX - 95;
+        let centerY = mouseY - 95;
 
         // change the length of the line
-        document.getElementById("line").setAttribute("x2", centerX);
-        document.getElementById("line").setAttribute("y2", centerY);
+        document.getElementById("line").setAttribute("x2", centerX + 75);
+        document.getElementById("line").setAttribute("y2", centerY + 75);
 
-        angle = Math.atan2(-centerX - 75, -centerY - 75);
-        speed = Math.hypot(centerX - 75, centerY - 75);
+        angle = Math.atan2(-(centerX - window.innerWidth), -(centerY - window.innerHeight));
+        speed = Math.hypot(centerX, centerY);
 
         // scale speed so that it does not exceed 100% (1)
         speed = speed / 75;
