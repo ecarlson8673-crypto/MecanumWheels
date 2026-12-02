@@ -28,8 +28,8 @@ function changeAngle() {
         let centerY = mouseY - 95;
 
         // change the length of the line
-        document.getElementById("line").setAttribute("x2", mouseX);
-        document.getElementById("line").setAttribute("y2", mouseY);
+        document.getElementById("line").setAttribute("x2", centerX);
+        document.getElementById("line").setAttribute("y2", centerY);
 
         angle = Math.atan2(centerX, centerY);
         speed = Math.hypot(centerX, centerY);
