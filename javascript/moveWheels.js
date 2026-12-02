@@ -22,4 +22,20 @@
         line.id = `FL${i}`;
         document.getElementById("FL").appendChild(line);
     }
+
+    y1 = 0;
+    y2 = -25;
+    for (let i = 0; i < 5; i++) {
+        let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+        line.classList.add("wheelLines");
+        FR[i] = [0, y1, 25, y2];
+        y1 += 10;
+        y2 += 10;
+        line.setAttribute("x1", FR[i][0]);
+        line.setAttribute("x2", FR[i][2]);
+        line.setAttribute("y1", FR[i][1]);
+        line.setAttribute("y2", FR[i][3]);
+        line.id = `FR${i}`;
+        document.getElementById("FR").appendChild(line);
+    }
 }
