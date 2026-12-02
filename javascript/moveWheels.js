@@ -15,10 +15,10 @@
         FL[i] = [0, y1, 25, y2];
         y1 += 10;
         y2 += 10;
-        line.setAttribute("x1", FL[i][0]);
-        line.setAttribute("x2", FL[i][2]);
-        line.setAttribute("y1", FL[i][1]);
-        line.setAttribute("y2", FL[i][3]);
+        line.setAttribute("x1", `${FL[i][0]}`);
+        line.setAttribute("x2", `${FL[i][2]}`);
+        line.setAttribute("y1", `${FL[i][1]}`);
+        line.setAttribute("y2", `${FL[i][3]}`);
         line.id = `FL${i}`;
         document.getElementById("FL").appendChild(line);
     }
