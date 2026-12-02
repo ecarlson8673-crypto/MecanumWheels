@@ -37,22 +37,22 @@
 #FL {
     position: absolute;
     right: calc(50% + 125px);
-    bottom: calc(50% + 100px);
+    bottom: calc(50% + 70px);
 }
 #BR {
     position: absolute;
     left: calc(50% + 125px);
-    top: calc(50% + 100px);
+    top: calc(50% + 70px);
 }
 #FR {
     position: absolute;
     left: calc(50% + 125px);
-    bottom: calc(50% + 100px);
+    bottom: calc(50% + 70px);
 }
 #BL {
     position: absolute;
     right: calc(50% + 125px);
-    top: calc(50% + 100px);
+    top: calc(50% + 70px);
 }
 .wheelLines {
     stroke: rgb(0, 0, 0);
