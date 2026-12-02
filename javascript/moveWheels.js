@@ -1,0 +1,25 @@
+// move the wheels using svg lines
+{
+    // position of the lines (x1, y1, x2, y2)
+    let FL = [];
+    let FR = [];
+    let BL = [];
+    let BR = [];
+
+    // add the lines to the svg containers
+    let y1 = -25;
+    let y2 = 0;
+    for (let i = 0; i < 5; i++) {
+        let line = document.createElement("line");
+        line.classList.add("wheelLines");
+        FL[i] = [0, y1, 25, y2];
+        y1 += 10;
+        y2 += 10;
+        line.setAttribute("x1", FL[i][0]);
+        line.setAttribute("x2", FL[i][2]);
+        line.setAttribute("y1", FL[i][1]);
+        line.setAttribute("y2", FL[i][3]);
+        line.id = `FL${i}`;
+        document.getElementById("FL").appendChild(line);
+    }
+}
