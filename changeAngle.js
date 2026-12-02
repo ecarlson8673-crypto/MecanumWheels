@@ -24,8 +24,8 @@ setInterval(changeAngle, 50);
 function changeAngle() {
     if (mouseDown == true) {
         // set the center of the circle as (0, 0)
-        let centerX = mouseX - 95;
-        let centerY = mouseY - 95;
+        let centerX = mouseX + 95;
+        let centerY = mouseY + 95;
 
         // change the length of the line
         document.getElementById("line").setAttribute("x2", centerX);
