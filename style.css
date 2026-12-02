@@ -39,7 +39,27 @@
     left: 250px;
     top: 250px;
 }
+#BR {
+    position: absolute;
+    left: 280px;
+    top: 320px;
+}
+#FR {
+    position: absolute;
+    left: 280px;
+    top: 250px;
+}
+#BL {
+    position: absolute;
+    left: 250px;
+    top: 320px;
+}
 .wheelLines {
+    stroke: rgb(0, 0, 0);
+    stroke-width: 4;
+}
+.wheel {
+    fill: rgb(200, 200, 200);
     stroke: rgb(0, 0, 0);
     stroke-width: 4;
 }
