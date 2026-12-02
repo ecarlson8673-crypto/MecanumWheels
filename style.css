@@ -36,22 +36,22 @@
 
 #FL {
     position: absolute;
-    left: calc(50% - 135px);
-    top: calc(50% - 125px);
+    right: calc(50% + 125px);
+    bottom: calc(50% + 125px);
 }
 #BR {
     position: absolute;
-    left: calc(50% + 135px);
+    left: calc(50% + 125px);
     top: calc(50% + 125px);
 }
 #FR {
     position: absolute;
-    left: calc(50% + 135px);
-    top: calc(50% - 125px);
+    left: calc(50% + 125px);
+    bottom: calc(50% + 125px);
 }
 #BL {
     position: absolute;
-    left: calc(50% - 135px);
+    right: calc(50% + 125px);
     top: calc(50% + 125px);
 }
 .wheelLines {
