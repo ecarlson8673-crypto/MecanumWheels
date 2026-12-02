@@ -4,13 +4,11 @@ function changeDown() {
     // get the position of the mouse relative to the circle
     if (mouseX > 20 && mouseX < 170 && mouseY > 20 && mouseY < 170) {
         mouseDown = true;
-        document.getElementById("ex").innerHTML = "down";
     }
 }
 
 document.addEventListener("mouseup", mouseUp);
 function mouseUp() {
-    document.getElementById("ex").innerHTML = "up";
     mouseDown = false;
 }
 
@@ -19,7 +17,6 @@ document.addEventListener("mousemove", moveMouse);
 function moveMouse(event) {
     mouseX = event.clientX;
     mouseY = event.clientY;
-    document.getElementById("ex").innerHTML = mouseX + " " + mouseY;
 }
 
 // change the angle is the mouse is down
@@ -33,5 +30,10 @@ function changeAngle() {
         // change the length of the line
         document.getElementById("line").setAttribute("x2", mouseX);
         document.getElementById("line").setAttribute("y2", mouseY);
+
+        angle = Math.atan2(centerX, centerY);
+        speed = Math.hypot(centerX, centerY);
+
+        document.getElementById("ex").innerHTML = angle + " " + speed;
     }
 }
