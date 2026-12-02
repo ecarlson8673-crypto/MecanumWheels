@@ -34,10 +34,6 @@
     border-radius: 50%;
 }
 
-#wheelContainer {
-    position: absolute;
-    background-color: rgb(0, 0, 0);
-}
 #FL {
     position: absolute;
     left: 100px;

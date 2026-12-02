@@ -10,7 +10,7 @@
     let y1 = -25;
     let y2 = 0;
     for (let i = 0; i < 5; i++) {
-        let line = document.createElement("line");
+        let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
         line.classList.add("wheelLines");
         FL[i] = [0, y1, 25, y2];
         y1 += 10;
