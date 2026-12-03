@@ -45,8 +45,8 @@
         let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
         line.classList.add("wheelLines");
         BR[i] = [0, y1, 50, y2];
-        y1 += 20;
-        y2 += 20;
+        y1 += 19;
+        y2 += 19;
         line.setAttribute("x1", BR[i][0]);
         line.setAttribute("x2", BR[i][2]);
         line.setAttribute("y1", BR[i][1]);
@@ -61,8 +61,8 @@
         let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
         line.classList.add("wheelLines");
         BL[i] = [0, y1, 50, y2];
-        y1 += 20;
-        y2 += 20;
+        y1 += 19;
+        y2 += 19;
         line.setAttribute("x1", BL[i][0]);
         line.setAttribute("x2", BL[i][2]);
         line.setAttribute("y1", BL[i][1]);
@@ -110,6 +110,24 @@
                 }
                 
                 // back left wheel
+                if (FR_BL > 0) {
+                    BL[i][1] -= 2;
+                    BL[i][3] -= 2;
+                } else {
+                    BL[i][1] += 2;
+                    BL[i][3] += 2;
+                }
+                
+                document.getElementById(`FR${i}`).setAttribute("y1", BL[i][1]);
+                document.getElementById(`FR${i}`).setAttribute("y2", BL[i][3]);
+                
+                if (BL[i][1] > 150) {
+                    BL[i][1] = 0;
+                    BL[i][3] = -50;
+                } else if (BL[i][3] < -50) {
+                    BL[i][1] = 150;
+                    BL[i][3] = 100;
+                }
             }
         }
         
@@ -139,7 +157,24 @@
                 }
 
                 // back right wheel
-
+                if (FL_BR > 0) {
+                    BR[i][1] -= 2;
+                    BR[i][3] -= 2;
+                } else {
+                    BR[i][1] += 2;
+                    BR[i][3] += 2;
+                }
+        
+                document.getElementById(`FL${i}`).setAttribute("y1", BR[i][1]);
+                document.getElementById(`FL${i}`).setAttribute("y2", BR[i][3]);
+        
+                if (BR[i][3] > 150) {
+                    BR[i][1] = -50;
+                    BR[i][3] = 0;
+                } else if (BR[i][1] < -50) {
+                    BR[i][1] = 100;
+                    BR[i][3] = 150;
+                }
             }
         }    
     }
