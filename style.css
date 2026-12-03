@@ -1,6 +1,6 @@
 #robot {
     position: absolute;
-    left: calc(50% - 105px);
+    left: calc(50% - 105px - 300px);
     top: calc(50% - 105px);
     width: 200px;
     height: 200px;
@@ -36,22 +36,22 @@
 
 #FL {
     position: absolute;
-    right: calc(50% + 125px);
+    right: calc(50% + 125px + 300px);
     bottom: calc(50% + 70px);
 }
 #BR {
     position: absolute;
-    left: calc(50% + 125px);
+    left: calc(50% + 125px - 300px);
     top: calc(50% + 70px);
 }
 #FR {
     position: absolute;
-    left: calc(50% + 125px);
+    left: calc(50% + 125px - 300px);
     bottom: calc(50% + 70px);
 }
 #BL {
     position: absolute;
-    right: calc(50% + 125px);
+    right: calc(50% + 125px + 300px);
     top: calc(50% + 70px);
 }
 .wheelLines {
