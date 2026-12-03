@@ -10,7 +10,7 @@
     let passed = [0, equation(0)];
 
     // create lines to make graph
-    for (let i = 0; i < 120; i++) {
+    for (let i = 0; i < 130; i++) {
         let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
         line.classList.add("graphLine");
         line.setAttribute("x1", passed[0]);
