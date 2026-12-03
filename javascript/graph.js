@@ -10,15 +10,15 @@
     let passed = [0, equation(0)];
 
     // create lines to make graph
-    for (let i = 0; i < 400; i++) {
+    for (let i = 0; i < 100; i++) {
         let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
         line.classList.add("graphLine");
         line.setAttribute("x1", passed[0]);
-        line.setAttribute("y1", (passed[1] * 100) + 200);
+        line.setAttribute("y1", (passed[1] * 100) + 150);
         passed[0] = i * 4;
         passed[1] = equation(i / 10);
         line.setAttribute("x2", passed[0]);
-        line.setAttribute("y2", (passed[1] * 100) + 200);
+        line.setAttribute("y2", (passed[1] * 100) + 150);
         document.getElementById("graph").appendChild(line);
     }
 }
