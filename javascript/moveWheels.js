@@ -84,6 +84,7 @@
 
             // move the lines on the wheels to represent the robot moving
             for (let i = 0; i < 8; i++) {
+                // front left wheel
                 FL[i][1] -= FL_BR * 2;
                 FL[i][3] -= FL_BR * 2;
 
@@ -97,6 +98,24 @@
                     FL[i][1] = 150;
                     FL[i][3] = 200;
                 }
+
+                // front right wheel
+                FR[i][1] -= FR_BL * 2;
+                FR[i][3] -= FR_BL * 2;
+
+                document.getElementById(`FR${i}`).setAttribute("y1", FR[i][1]);
+                document.getElementById(`FR${i}`).setAttribute("y2", FR[i][3]);
+
+                if (FL[i][3] > 150) {
+                    FR[i][1] = 0;
+                    FR[i][3] = -50;
+                } else if (FL[i][1] < -50) {
+                    FR[i][1] = 200;
+                    FR[i][3] = 150;
+                }
+
+                // back left wheel
+                // back right wheel
             }
         }
     }
