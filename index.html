@@ -4,8 +4,8 @@
     <link rel="stylesheet" href="style.css">
     <title>The Math of Mecanum wheels</title>
     <body>
-        <div id="circle" title="Drag the line around to change the speed and direction of the robot."></div>
-        <svg id="lineContainer" width="150" height="150" xmlns="http://www.w3.org/2000/svg">
+        <div id="circle"></div>
+        <svg id="lineContainer" width="150" height="150" xmlns="http://www.w3.org/2000/svg" title="Drag the line around to change the speed and direction of the robot.">
             <line id="line" x1="75" y1="75" x2="75" y2="0" />
         </svg>
 
@@ -22,6 +22,7 @@
         <svg id="BR" width="50" height="100" xmls="http://www.w3.org/2000/svg" viewBox="0 0 50 100">
             <rect class="wheel" width="46" height="96" x="2" y="2" />
         </svg>
+        <div id="graph"></div>
         <div id="ex" style="position: absolute; top: 500px;"></div>
     </body>
     <script>
