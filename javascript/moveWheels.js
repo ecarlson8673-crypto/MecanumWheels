@@ -76,7 +76,7 @@
     setInterval(move, 2);
     function move() {
         currentTime = new Date().getTime();
-        if (currentTime > time + (50 / Math.speed)) {
+        if (currentTime > time + (50 / speed)) {
             time = new Date().getTime();
             // find the amount the wheels are going to be moving
             let FL_BR = Math.sin(angle + Math.PI*0.25);
@@ -90,7 +90,7 @@
                 document.getElementById(`FL${i}`).setAttribute("y1", FL[i][1]);
                 document.getElementById(`FL${i}`).setAttribute("y2", FL[i][3]);
 
-                if (FL[i][3] > 150) {
+                if (FL[i][3] > 150 || FL[i][1] < -50) {
                     FL[i][1] = -50;
                     FL[i][3] = 0;
                 }
