@@ -75,3 +75,7 @@
     stroke: rgb(0, 0, 0);
     stroke-width: 6;
 }
+.graphLine {
+    stroke: rgb(0, 0, 0);
+    stroke-width: 3;
+}

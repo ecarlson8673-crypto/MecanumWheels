@@ -12,7 +12,7 @@
     // create lines to make graph
     for (let i = 0; i < 200; i++) {
         let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
-        line.classList.add()
+        line.classList.add("graphLine");
         
         equation(input * i * 2);
 
