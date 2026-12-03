@@ -101,10 +101,10 @@
                 document.getElementById(`FR${i}`).setAttribute("y1", FR[i][1]);
                 document.getElementById(`FR${i}`).setAttribute("y2", FR[i][3]);
                 
-                if (FR[i][3] > 150) {
+                if (FR[i][1] > 150) {
                     FR[i][1] = 0;
                     FR[i][3] = -50;
-                } else if (FR[i][1] < -50) {
+                } else if (FR[i][3] < -50) {
                     FR[i][1] = 150;
                     FR[i][3] = 100;
                 }
@@ -130,10 +130,10 @@
                 document.getElementById(`FL${i}`).setAttribute("y1", FL[i][1]);
                 document.getElementById(`FL${i}`).setAttribute("y2", FL[i][3]);
         
-                if (FL[i][1] > 150) {
+                if (FL[i][3] > 150) {
                     FL[i][1] = -50;
                     FL[i][3] = 0;
-                } else if (FL[i][3] < -50) {
+                } else if (FL[i][1] < -50) {
                     FL[i][1] = 100;
                     FL[i][3] = 150;
                 }
