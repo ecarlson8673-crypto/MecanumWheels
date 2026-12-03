@@ -84,14 +84,19 @@
         let FR_BL = -Math.sin(angle - Math.PI*0.25);
 
         // change wheel speed for FR and BL
-        if (currentTime > timeFR + (20 / FR_BL)) {
+        if (currentTime > timeFR + (20 / Math.abs(FR_BL))) {
             timeFR = new Date().getTime();
 
             // move the lines on the wheels to represent the robot moving
             for (let i = 0; i < 8; i++) {
                 // front right wheel
-                FR[i][1] -= 2;
-                FR[i][3] -= 2;
+                if (FR_BL > 0) {
+                    FR[i][1] -= 2;
+                    FR[i][3] -= 2;
+                } else {
+                    FR[i][1] += 2;
+                    FR[i][3] += 2;
+                }
                 
                 document.getElementById(`FR${i}`).setAttribute("y1", FR[i][1]);
                 document.getElementById(`FR${i}`).setAttribute("y2", FR[i][3]);
@@ -109,13 +114,18 @@
         }
         
         // change wheel speed for FL and BR
-        if (currentTime > timeFL + (20 / FL_BR)) {
+        if (currentTime > timeFL + (20 / Math.abs(FL_BR))) {
             timeFL = new Date().getTime();
 
             for (let i = 0; i < 8; i++) {            
                 // front left wheel
-                FL[i][1] -= 2;
-                FL[i][3] -= 2;
+                if (FRL_BR > 1) {
+                    FL[i][1] -= 2;
+                    FL[i][3] -= 2;
+                } else {
+                    FL[i][1] += 2;
+                    FL[i][3] += 2;
+                }
         
                 document.getElementById(`FL${i}`).setAttribute("y1", FL[i][1]);
                 document.getElementById(`FL${i}`).setAttribute("y2", FL[i][3]);
