@@ -5,7 +5,7 @@
         return Math.sin(x + (Math.PI * 0.25));
     }
     // the amount increased everytime
-    let input = Math.PI / 200;
+    let input = Math.PI / 100;
     // the past x and y position
     let passed = [0, equation(0)];
 
