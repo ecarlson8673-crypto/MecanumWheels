@@ -13,8 +13,8 @@
         let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
         line.classList.add("wheelLines");
         FL[i] = [0, y1, 50, y2];
-        y1 += 18;
-        y2 += 18;
+        y1 += 19;
+        y2 += 19;
         line.setAttribute("x1", FL[i][0]);
         line.setAttribute("x2", FL[i][2]);
         line.setAttribute("y1", FL[i][1]);
@@ -29,8 +29,8 @@
         let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
         line.classList.add("wheelLines");
         FR[i] = [0, y1, 50, y2];
-        y1 += 20;
-        y2 += 20;
+        y1 += 19;
+        y2 += 19;
         line.setAttribute("x1", FR[i][0]);
         line.setAttribute("x2", FR[i][2]);
         line.setAttribute("y1", FR[i][1]);
