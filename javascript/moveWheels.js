@@ -120,11 +120,11 @@
             for (let i = 0; i < 8; i++) {            
                 // front left wheel
                 if (FL_BR > 1) {
-                    FL[i][1] += 2;
-                    FL[i][3] += 2;
-                } else {
                     FL[i][1] -= 2;
                     FL[i][3] -= 2;
+                } else {
+                    FL[i][1] += 2;
+                    FL[i][3] += 2;
                 }
         
                 document.getElementById(`FL${i}`).setAttribute("y1", FL[i][1]);
