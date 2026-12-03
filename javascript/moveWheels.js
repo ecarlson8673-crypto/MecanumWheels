@@ -80,8 +80,8 @@
         currentTime = new Date().getTime();
 
         // find the amount the wheels are going to be moving
-        let FL_BR = Math.sin(angle + Math.PI*0.25);
-        let FR_BL = -Math.sin(angle + Math.PI*0.25);
+        let FL_BR = Math.sin(angle - Math.PI*0.25);
+        let FR_BL = -Math.sin(angle - Math.PI*0.25);
 
         // change wheel speed for FR and BL
         if (currentTime > timeFR + (20 / Math.abs(FR_BL))) {
