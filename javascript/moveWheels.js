@@ -119,7 +119,7 @@
 
             for (let i = 0; i < 8; i++) {            
                 // front left wheel
-                if (FL_BR > 1) {
+                if (FL_BR > 0) {
                     FL[i][1] -= 2;
                     FL[i][3] -= 2;
                 } else {
