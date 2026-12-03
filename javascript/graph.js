@@ -5,7 +5,7 @@
         return Math.sin(x + (Math.PI * 0.25));
     }
     // the past x and y position
-    let passed = [0, equation(0)];
+    let passed = [2, equation(0)];
 
     // create lines to make graph
     for (let i = 0; i < 130; i++) {
@@ -13,7 +13,7 @@
         line.classList.add("graphLine");
         line.setAttribute("x1", passed[0]);
         line.setAttribute("y1", -((passed[1] * 100) - 150));
-        passed[0] = i * 4;
+        passed[0] = (i + 2) * 4;
         passed[1] = equation(i / 10);
         line.setAttribute("x2", passed[0]);
         line.setAttribute("y2", -((passed[1] * 100) - 150));
@@ -24,7 +24,7 @@
         return -Math.sin(x - (Math.PI * 0.25));
     }
     // passed x and y posiitons
-    passed = [0, equationTwo(0)];
+    passed = [2, equationTwo(0)];
 
     // create lines to make graph two
     for (let i = 0; i < 130; i++) {
@@ -32,7 +32,7 @@
         line.classList.add("graphLine");
         line.setAttribute("x1", passed[0]);
         line.setAttribute("y1", -((passed[1] * 100) - 150));
-        passed[0] = i * 4;
+        passed[0] = (i + 2) * 4;
         passed[1] = equationTwo(i / 10);
         line.setAttribute("x2", passed[0]);
         line.setAttribute("y2", -((passed[1] * 100) - 150));
