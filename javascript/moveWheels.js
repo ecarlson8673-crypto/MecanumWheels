@@ -76,7 +76,7 @@
     setInterval(move, 2);
     function move() {
         currentTime = new Date().getTime();
-        if (currentTime > time + (50 / speed)) {
+        if (currentTime > time + (20 / speed)) {
             time = new Date().getTime();
             // find the amount the wheels are going to be moving
             let FL_BR = Math.sin(angle + Math.PI*0.25);
@@ -84,15 +84,18 @@
 
             // move the lines on the wheels to represent the robot moving
             for (let i = 0; i < 8; i++) {
-                FL[i][1] += FL_BR * 5;
-                FL[i][3] += FL_BR * 5;
+                FL[i][1] -= FL_BR * 2;
+                FL[i][3] -= FL_BR * 2;
 
                 document.getElementById(`FL${i}`).setAttribute("y1", FL[i][1]);
                 document.getElementById(`FL${i}`).setAttribute("y2", FL[i][3]);
 
-                if (FL[i][3] > 150 || FL[i][1] < -50) {
+                if (FL[i][3] > 150) {
                     FL[i][1] = -50;
                     FL[i][3] = 0;
+                } else if (FL[i][1] < -50) {
+                    FL[i][1] = 150;
+                    FL[i][3] = 200;
                 }
             }
         }
