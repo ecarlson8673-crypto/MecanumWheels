@@ -72,25 +72,54 @@
     }
 
     let currentTime = new Date().getTime();
-    let time = new Date().getTime();
+    let timeFL = new Date().getTime();
+    let timeFR = new Date().getTime();
     setInterval(move, 2);
     function move() {
+        // get current time
         currentTime = new Date().getTime();
-        if (currentTime > time + (20 / speed)) {
-            time = new Date().getTime();
-            // find the amount the wheels are going to be moving
-            let FL_BR = Math.sin(angle + Math.PI*0.25);
-            let FR_BL = -Math.sin(angle - Math.PI*0.25);
+
+        // find the amount the wheels are going to be moving
+        let FL_BR = Math.sin(angle + Math.PI*0.25);
+        let FR_BL = -Math.sin(angle - Math.PI*0.25);
+
+        // change wheel speed for FR and BL
+        if (currentTime > timeFR + (20 * FR_BL)) {
+            timeFR = new Date().getTime();
 
             // move the lines on the wheels to represent the robot moving
             for (let i = 0; i < 8; i++) {
+                // front right wheel
+                FR[i][1] -= FR_BL * 2;
+                FR[i][3] -= FR_BL * 2;
+                
+                document.getElementById(`FR${i}`).setAttribute("y1", FR[i][1]);
+                document.getElementById(`FR${i}`).setAttribute("y2", FR[i][3]);
+                
+                if (FR[i][3] > 150) {
+                    FR[i][1] = 0;
+                    FR[i][3] = -50;
+                } else if (FR[i][1] < -50) {
+                    FR[i][1] = 150;
+                    FR[i][3] = 100;
+                }
+                
+                // back left wheel
+            }
+        }
+        
+        // change wheel speed for FL and BR
+        if (currentTime > timeFL + (20 * FL_BR)) {
+            timeFL = new Date().getTime();
+
+            for (let i = 0; i < 8; i++) {            
                 // front left wheel
                 FL[i][1] -= FL_BR * 2;
                 FL[i][3] -= FL_BR * 2;
-
+        
                 document.getElementById(`FL${i}`).setAttribute("y1", FL[i][1]);
                 document.getElementById(`FL${i}`).setAttribute("y2", FL[i][3]);
-
+        
                 if (FL[i][3] > 150) {
                     FL[i][1] = -50;
                     FL[i][3] = 0;
@@ -99,24 +128,9 @@
                     FL[i][3] = 150;
                 }
 
-                // front right wheel
-                FR[i][1] -= FR_BL * 2;
-                FR[i][3] -= FR_BL * 2;
-
-                document.getElementById(`FR${i}`).setAttribute("y1", FR[i][1]);
-                document.getElementById(`FR${i}`).setAttribute("y2", FR[i][3]);
-
-                if (FR[i][3] > 150) {
-                    FR[i][1] = 0;
-                    FR[i][3] = -50;
-                } else if (FR[i][1] < -50) {
-                    FR[i][1] = 150;
-                    FR[i][3] = 100;
-                }
-
-                // back left wheel
                 // back right wheel
+
             }
-        }
+        }    
     }
 }
