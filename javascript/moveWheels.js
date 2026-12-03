@@ -80,7 +80,7 @@
         currentTime = new Date().getTime();
 
         // find the amount the wheels are going to be moving
-        let FL_BR = Math.sin(angle - Math.PI*0.25);
+        let FL_BR = Math.sin(angle + Math.PI*0.25);
         let FR_BL = -Math.sin(angle - Math.PI*0.25);
 
         // change wheel speed for FR and BL
@@ -118,8 +118,8 @@
                     BL[i][3] += 2;
                 }
                 
-                document.getElementById(`FR${i}`).setAttribute("y1", BL[i][1]);
-                document.getElementById(`FR${i}`).setAttribute("y2", BL[i][3]);
+                document.getElementById(`BL${i}`).setAttribute("y1", BL[i][1]);
+                document.getElementById(`BL${i}`).setAttribute("y2", BL[i][3]);
                 
                 if (BL[i][1] > 150) {
                     BL[i][1] = 0;
@@ -165,8 +165,8 @@
                     BR[i][3] += 2;
                 }
         
-                document.getElementById(`FL${i}`).setAttribute("y1", BR[i][1]);
-                document.getElementById(`FL${i}`).setAttribute("y2", BR[i][3]);
+                document.getElementById(`BR${i}`).setAttribute("y1", BR[i][1]);
+                document.getElementById(`BR${i}`).setAttribute("y2", BR[i][3]);
         
                 if (BR[i][3] > 150) {
                     BR[i][1] = -50;
