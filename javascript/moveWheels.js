@@ -70,4 +70,29 @@
         line.id = `BL${i}`;
         document.getElementById("BL").appendChild(line);
     }
+
+    let currentTime = new Date().getTime();
+    let time = new Date().getTime();
+    setInterval(moveWheels, 2) {
+        currentTime = new Date().getTime();
+        if (currentTime > time + (speed * 10)) {
+            // find the amount the wheels are going to be moving
+            let FL_BR = Math.sin(angle + Math.PI*0.25);
+            let FR_BL = -Math.sin(angle - Math.PI*0.25);
+
+            // move the lines on the wheels to represent the robot moving
+            for (let i = 0; i < 8; i++) {
+                FL[i][1] += FL_BR * 5;
+                FL[i][3] += FL_BR * 5;
+
+                document.getElementById(`FL${i}`).setAttribute("y1", FL[i][1]);
+                document.getElementById(`FL${i}`).setAttribute("y2", FL[i][3]);
+
+                if (FL[i][3] > 150) {
+                    FL[i][1] = -50;
+                    FL[i][3] = 0;
+                }
+            }
+        }
+    }
 }
