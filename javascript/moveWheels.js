@@ -13,8 +13,8 @@
         let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
         line.classList.add("wheelLines");
         FL[i] = [0, y1, 50, y2];
-        y1 += 20;
-        y2 += 20;
+        y1 += 18;
+        y2 += 18;
         line.setAttribute("x1", FL[i][0]);
         line.setAttribute("x2", FL[i][2]);
         line.setAttribute("y1", FL[i][1]);
@@ -76,7 +76,7 @@
     setInterval(move, 2);
     function move() {
         currentTime = new Date().getTime();
-        if (currentTime > time + (100 / speed)) {
+        if (currentTime > time + (50 / Math.speed)) {
             time = new Date().getTime();
             // find the amount the wheels are going to be moving
             let FL_BR = Math.sin(angle + Math.PI*0.25);
