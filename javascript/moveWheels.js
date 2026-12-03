@@ -90,8 +90,8 @@
             // move the lines on the wheels to represent the robot moving
             for (let i = 0; i < 8; i++) {
                 // front right wheel
-                FR[i][1] -= FR_BL * 2;
-                FR[i][3] -= FR_BL * 2;
+                FR[i][1] -= 2;
+                FR[i][3] -= 2;
                 
                 document.getElementById(`FR${i}`).setAttribute("y1", FR[i][1]);
                 document.getElementById(`FR${i}`).setAttribute("y2", FR[i][3]);
@@ -114,8 +114,8 @@
 
             for (let i = 0; i < 8; i++) {            
                 // front left wheel
-                FL[i][1] -= FL_BR * 2;
-                FL[i][3] -= FL_BR * 2;
+                FL[i][1] -= 2;
+                FL[i][3] -= 2;
         
                 document.getElementById(`FL${i}`).setAttribute("y1", FL[i][1]);
                 document.getElementById(`FL${i}`).setAttribute("y2", FL[i][3]);
