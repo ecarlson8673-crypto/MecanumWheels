@@ -84,7 +84,7 @@
         let FR_BL = -Math.sin(angle - Math.PI*0.25);
 
         // change wheel speed for FR and BL
-        if (currentTime > timeFR + (20 * FR_BL)) {
+        if (currentTime > timeFR + (20 / FR_BL)) {
             timeFR = new Date().getTime();
 
             // move the lines on the wheels to represent the robot moving
@@ -109,7 +109,7 @@
         }
         
         // change wheel speed for FL and BR
-        if (currentTime > timeFL + (20 * FL_BR)) {
+        if (currentTime > timeFL + (20 / FL_BR)) {
             timeFL = new Date().getTime();
 
             for (let i = 0; i < 8; i++) {            
