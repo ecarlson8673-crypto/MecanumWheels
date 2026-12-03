@@ -14,11 +14,11 @@
         let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
         line.classList.add("graphLine");
         line.setAttribute("x1", passed[0]);
-        line.setAttribute("y1", (passed[1] * 100));
+        line.setAttribute("y1", (passed[1] * 100) + 200);
         passed[0] = i * 4;
         passed[1] = equation(i / 10);
         line.setAttribute("x2", passed[0]);
-        line.setAttribute("y2", (passed[1] * 100));
+        line.setAttribute("y2", (passed[1] * 100) + 200);
         document.getElementById("graph").appendChild(line);
     }
 }
