@@ -76,7 +76,7 @@
     setInterval(move, 2);
     function move() {
         currentTime = new Date().getTime();
-        if (currentTime > time + (speed * 10)) {
+        if (currentTime > time + (100 / speed)) {
             time = new Date().getTime();
             // find the amount the wheels are going to be moving
             let FL_BR = Math.sin(angle + Math.PI*0.25);
