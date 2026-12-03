@@ -65,7 +65,7 @@
 }
 #graph {
     position: absolute;
-    left: calc(50% + 100px);
+    left: calc(50% + 50px);
     top: calc(50% - 150px);
 }
 #graphBack {
