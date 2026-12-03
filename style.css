@@ -73,9 +73,9 @@
 }
 .axis {
     stroke: rgb(0, 0, 0);
-    stroke-width: 6;
+    stroke-width: 4;
 }
 .graphLine {
     stroke: rgb(0, 0, 0);
-    stroke-width: 3;
+    stroke-width: 2;
 }
