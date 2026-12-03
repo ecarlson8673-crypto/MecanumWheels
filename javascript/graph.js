@@ -15,8 +15,8 @@
         line.classList.add("graphLine");
         line.setAttribute("x1", passed[0]);
         line.setAttribute("y1", (passed[1] * 100));
-        passed[0] = input * i * 2;
-        passed[1] = equation(input * i * 2);
+        passed[0] = i * 2;
+        passed[1] = equation(i * 2);
         line.setAttribute("x2", passed[0]);
         line.setAttribute("y2", (passed[1] * 100));
         document.getElementById("graph").appendChild(line);
