@@ -106,8 +106,13 @@
     stroke-width: 2;
 }
 #xAxis {
-
+    position: absolute;
+    left: calc(50% + 300px);
+    top: calc(50% + 180px);
 }
 #yAxis {
-
+    position: absolute;
+    left: calc(50% + 20px);
+    top: calc(50% - 25px);
+    transform: rotate(90deg);
 }
