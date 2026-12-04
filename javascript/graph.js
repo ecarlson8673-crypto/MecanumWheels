@@ -17,7 +17,13 @@
         passed[1] = equation(i / 10);
         line.setAttribute("x2", passed[0]);
         line.setAttribute("y2", -((passed[1] * 100) - 150));
+        line.id = `R${i}`;
         document.getElementById("graph").appendChild(line);
+    }
+    for (let i = 0; i < 130; i++) {
+        let title = document.createElmenet("title");
+        title.innerHTML = equation(i / 10);
+        document.getELementById(`R${i}`).appendChild(title);
     }
 
     function equationTwo(x) {
