@@ -53,6 +53,5 @@
             //amount = equationR(Number(amount.replace("R", "")));
         }*/
         document.getElementById("ex").innerHTML = typeof amount;
-        document.getElementById("ex").innerHTML = amount;
     }
 }
