@@ -45,7 +45,7 @@
 
     function displayAmount(i) {
         let amount = i.currentTarget.id;
-        if (amount.inlcudes("B")) {
+        if (String(amount).inlcudes("B")) {
             amount = equationB(Number(amount.replace("B", "")));
         } else {
             amount = equationR(Number(amount.replace("R", "")));
