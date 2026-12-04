@@ -13,7 +13,7 @@
         line.classList.add("graphLine");
         line.setAttribute("x1", passed[0]);
         line.setAttribute("y1", -((passed[1] * 100) - 150));
-        passed[0] = i * Math.PI;
+        passed[0] = i * 4;
         passed[1] = equation(i / 10);
         line.setAttribute("x2", passed[0]);
         line.setAttribute("y2", -((passed[1] * 100) - 150));
@@ -32,7 +32,7 @@
         line.classList.add("graphLine");
         line.setAttribute("x1", passed[0]);
         line.setAttribute("y1", -((passed[1] * 100) - 150));
-        passed[0] = i * Math.PI;
+        passed[0] = i * 4;
         passed[1] = equationTwo(i / 10);
         line.setAttribute("x2", passed[0]);
         line.setAttribute("y2", -((passed[1] * 100) - 150));
