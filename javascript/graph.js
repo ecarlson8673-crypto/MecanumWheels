@@ -46,9 +46,9 @@
     function displayAmount(i) {
         let amount = String(i.currentTarget.id);
         if (amount.includes("B")) {
-            amount = equationB(Number(amount.replace("B", "")));
+            amount = equationB(Number(amount.replace("B", "")) / 10);
         } else {
-            amount = equationR(Number(amount.replace("R", "")));
+            amount = equationR(Number(amount.replace("R", "")) / 10);
         }
         document.getElementById("ex").innerHTML = amount;
     }
