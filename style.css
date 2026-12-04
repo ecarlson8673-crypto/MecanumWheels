@@ -54,6 +54,18 @@
     top: 55px;
     font-size: 25px;
 }
+#redWheels {
+    position: absolute;
+    left: 200px;
+    top: 90px;
+    font-size: 25px;
+}
+#blueWheels {
+    position: absolute;
+    left: 200px;
+    top: 125px;
+    font-size: 25px;
+}
 
 #FL {
     position: absolute;

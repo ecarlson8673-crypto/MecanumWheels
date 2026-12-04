@@ -48,5 +48,7 @@ function changeAngle() {
         // change the speed and heading of the robot information
         document.getElementById("heading").innerHTML = Math.round(angle * 1000) / 1000;
         document.getElementById("speed").innerHTML = Math.round(speed * 100);
+        document.getElementById("redSpeed").innerHTML = Math.round(equationR(angle) * 100);
+        document.getElementById("blueSpeed").innerHTML = Math.round(equationB(angle) * 100);
     }
 }
