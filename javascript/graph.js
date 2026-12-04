@@ -17,7 +17,7 @@
         passed[1] = equationB(i / 10);
         line.setAttribute("x2", passed[0]);
         line.setAttribute("y2", -((passed[1] * 100) - 150));
-        line.id = `B${i}`;
+        line.id = `R${i}`;
         line.onmouseover = displayAmount;
         document.getElementById("graph").appendChild(line);
     }
@@ -38,7 +38,7 @@
         passed[1] = equationR(i / 10);
         line.setAttribute("x2", passed[0]);
         line.setAttribute("y2", -((passed[1] * 100) - 150));
-        line.id = `R${i}`;
+        line.id = `B${i}`;
         line.onmouseover = displayAmount;
         document.getElementById("graph").appendChild(line);
     }
@@ -52,7 +52,7 @@
             document.getElementById("ex").innerHTML = "R";
             //amount = equationR(Number(amount.replace("R", "")));
         }*/
-        document.getElementById("ex").innerHTML = typeof(amount);
+        document.getElementById("ex").innerHTML = typeof amount;
         document.getElementById("ex").innerHTML = amount;
     }
 }
