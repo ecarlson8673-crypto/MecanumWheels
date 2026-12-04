@@ -45,13 +45,13 @@
 #headingContainer {
     position: absolute;
     left: 200px;
-    top: 10px;
+    top: 20px;
     font-size: 25px;
 }
 #speedContainer {
     position: absolute;
     left: 200px;
-    top: 50px;
+    top: 55px;
     font-size: 25px;
 }
 
@@ -125,6 +125,6 @@
 #yAxis {
     position: absolute;
     left: calc(50% + 15px);
-    top: calc(50% - 110px);
+    top: calc(50% + 90px);
     transform: rotate(90deg);
 }
