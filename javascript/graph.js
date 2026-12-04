@@ -46,8 +46,10 @@
     function displayAmount(i) {
         let amount = i.currentTarget.id;
         if (String(amount).inlcudes("B")) {
+            document.getElementById("ex").innerHTML = "B";
             amount = equationB(Number(amount.replace("B", "")));
         } else {
+            document.getElementById("ex").innerHTML = "R";
             amount = equationR(Number(amount.replace("R", "")));
         }
         document.getElementById("ex").innerHTML = amount;
