@@ -1,7 +1,7 @@
 #robot {
     position: absolute;
     left: calc(50% - 105px - 200px);
-    top: calc(50% - 205px);
+    top: calc(50% - 5px);
     width: 200px;
     height: 200px;
     background-color: rgb(200, 200, 200);
@@ -46,13 +46,13 @@
     position: absolute;
     left: 200px;
     top: 10px;
-    font-size: 30px;
+    font-size: 25px;
 }
 #speedContainer {
     position: absolute;
     left: 200px;
     top: 50px;
-    font-size: 30px;
+    font-size: 25px;
 }
 
 #FL {
@@ -120,11 +120,11 @@
 #xAxis {
     position: absolute;
     left: calc(50% + 250px);
-    top: calc(50% + 160px);
+    top: calc(50% + 260px);
 }
 #yAxis {
     position: absolute;
     left: calc(50% + 15px);
-    top: calc(50% - 10px);
+    top: calc(50% - 110px);
     transform: rotate(90deg);
 }
