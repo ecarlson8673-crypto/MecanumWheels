@@ -46,12 +46,10 @@
     function displayAmount(i) {
         let amount = String(i.currentTarget.id);
         if (amount.includes("B")) {
-            document.getElementById("ex").innerHTML = "B";
-            //amount = equationB(Number(amount.replace("B", "")));
+            amount = equationB(Number(amount.replace("B", "")));
         } else {
-            document.getElementById("ex").innerHTML = "R";
-            //amount = equationR(Number(amount.replace("R", "")));
+            amount = equationR(Number(amount.replace("R", "")));
         }
-        //document.getElementById("ex").innerHTML = typeof amount;
+        document.getElementById("ex").innerHTML = amount;
     }
 }
