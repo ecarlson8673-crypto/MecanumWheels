@@ -21,7 +21,7 @@
         document.getElementById("graph").appendChild(line);
     }
     for (let i = 0; i < 130; i++) {
-        let title = document.createElemenet("title");
+        let title = document.createElement("title");
         title.innerHTML = equation(i / 10);
         document.getELementById(`B${i}`).appendChild(title);
     }
