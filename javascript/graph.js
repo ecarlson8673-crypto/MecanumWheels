@@ -21,7 +21,7 @@
         document.getElementById("graph").appendChild(line);
     }
     for (let i = 0; i < 130; i++) {
-        let title = document.createElement("title");
+        let title = document.createElementNS("http://www.w3.org/2000/svg", "title");
         title.innerHTML = equation(i / 10);
         document.getElementById(`B${i}`).appendChild(title);
     }
@@ -46,7 +46,7 @@
         document.getElementById("graph").appendChild(line);
     }
     for (let i = 0; i < 130; i++) {
-        let title = document.createElement("title");
+        let title = document.createElementNS("http://www.w3.org/2000/svg", "title");
         title.innerHTML = equationTwo(i / 10);
         document.getElementById(`R${i}`).appendChild(title);
     }
