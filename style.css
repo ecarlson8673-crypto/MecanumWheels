@@ -107,12 +107,12 @@
 }
 #xAxis {
     position: absolute;
-    left: calc(50% + 300px);
-    top: calc(50% + 180px);
+    left: calc(50% + 250px);
+    top: calc(50% + 160px);
 }
 #yAxis {
     position: absolute;
-    left: calc(50% + 20px);
-    top: calc(50% - 25px);
+    left: calc(50% + 10px);
+    top: calc(50% - 10px);
     transform: rotate(90deg);
 }
