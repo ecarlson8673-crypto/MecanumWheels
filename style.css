@@ -23,6 +23,15 @@
     border-color: rgb(0, 0, 0);
     z-index: -1;
 }
+#center {
+    position: absolute;
+    left: 82px;
+    top: 82px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: rgb(0, 0, 0);
+}
 #line {
     stroke: rgb(100, 200, 20);
     stroke-width: 4;
@@ -59,12 +68,12 @@
     stroke-width: 4;
 }
 .wheelFLBR {
-    fill: rgb(130, 130, 255);
+    fill: rgb(170, 170, 255);
     stroke: rgb(0, 0, 0);
     stroke-width: 4;
 }
 .wheelFRBL {
-    fill: rgb(255, 130, 130);
+    fill: rgb(255, 170, 170);
     stroke: rgb(0, 0, 0);
     stroke-width: 4;
 }
