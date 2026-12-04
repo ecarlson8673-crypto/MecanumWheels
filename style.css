@@ -58,8 +58,13 @@
     stroke: rgb(0, 0, 0);
     stroke-width: 4;
 }
-.wheel {
-    fill: rgb(200, 200, 200);
+.wheelFLBR {
+    fill: rgb(130, 130, 255);
+    stroke: rgb(0, 0, 0);
+    stroke-width: 4;
+}
+.wheelFRBL {
+    fill: rgb(255, 130, 130);
     stroke: rgb(0, 0, 0);
     stroke-width: 4;
 }
