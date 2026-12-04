@@ -39,10 +39,17 @@
         line.setAttribute("x2", passed[0]);
         line.setAttribute("y2", -((passed[1] * 100) - 150));
         line.id = `R${i}`;
+        line.onmouseover = displayAmount;
         document.getElementById("graph").appendChild(line);
     }
 
     function displayAmount(i) {
-        document.getElementById("ex").innerHTML = i.currentTarget.id;
+        let amount = i.currentTarget.id;
+        if (amount.inlcudes("B")) {
+            amount = equationB(Number(amount.replace("B", "")));
+        } else {
+            amount = equationR(Number(amount.replace("R", "")));
+        }
+        document.getElementById("ex").innerHTML = amount;
     }
 }
