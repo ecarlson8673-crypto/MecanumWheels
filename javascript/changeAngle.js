@@ -42,8 +42,8 @@ function changeAngle() {
 
         // move the line on the graph to show the speed going to the wheels
         let line = document.getElementById("angle");
-        line.setAttribute("x1", (angle * 125) + 250);
-        line.setAttribute("x2", (angle * 125) + 250);
+        line.setAttribute("x1", ((angle / Math.PI) * 125) + 250);
+        line.setAttribute("x2", ((angle / Math.PI) * 125) + 250);
 
         document.getElementById("ex").innerHTML = "angle: " + angle + " speed: " + speed + " x: " + centerX + " y: " + centerY;
     }
