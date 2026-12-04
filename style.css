@@ -1,7 +1,7 @@
 #robot {
     position: absolute;
     left: calc(50% - 105px - 200px);
-    top: calc(50% - 105px);
+    top: calc(50% - 205px);
     width: 200px;
     height: 200px;
     background-color: rgb(200, 200, 200);
@@ -58,22 +58,22 @@
 #FL {
     position: absolute;
     right: calc(50% + 125px + 200px);
-    bottom: calc(50% + 70px);
+    bottom: calc(50% - 30px);
 }
 #BR {
     position: absolute;
     left: calc(50% + 125px - 200px);
-    top: calc(50% + 70px);
+    top: calc(50% + 170px);
 }
 #FR {
     position: absolute;
     left: calc(50% + 125px - 200px);
-    bottom: calc(50% + 70px);
+    bottom: calc(50% - 30px);
 }
 #BL {
     position: absolute;
     right: calc(50% + 125px + 200px);
-    top: calc(50% + 70px);
+    top: calc(50% + 170px);
 }
 .wheelLines {
     stroke: rgb(0, 0, 0);
@@ -92,7 +92,7 @@
 #graph {
     position: absolute;
     left: calc(50% + 50px);
-    top: calc(50% - 150px);
+    top: calc(50% - 50px);
 }
 #graphBack {
     fill: rgb(200, 200, 200);
