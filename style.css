@@ -25,8 +25,8 @@
 }
 #center {
     position: absolute;
-    left: 82px;
-    top: 82px;
+    left: 85px;
+    top: 85px;
     width: 20px;
     height: 20px;
     border-radius: 50%;
@@ -109,5 +109,5 @@
 
 }
 #yAxis {
-    
+
 }
