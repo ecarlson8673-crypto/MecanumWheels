@@ -75,8 +75,12 @@
     stroke: rgb(0, 0, 0);
     stroke-width: 4;
 }
-.graphLine {
-    stroke: rgb(0, 0, 0);
+.graphLineR {
+    stroke: rgb(255, 80, 80);
+    stroke-width: 2;
+}
+.graphLineB {
+    stroke: rgb(80, 80, 255);
     stroke-width: 2;
 }
 .PI {

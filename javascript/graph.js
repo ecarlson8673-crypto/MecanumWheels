@@ -10,7 +10,7 @@
     // create lines to make graph
     for (let i = 0; i < 130; i++) {
         let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
-        line.classList.add("graphLine");
+        line.classList.add("graphLineR");
         line.setAttribute("x1", passed[0]);
         line.setAttribute("y1", -((passed[1] * 100) - 150));
         passed[0] = i * 4;
@@ -29,7 +29,7 @@
     // create lines to make graph two
     for (let i = 0; i < 130; i++) {
         let line = document.createElementNS("http://www.w3.org/2000/svg", "line");
-        line.classList.add("graphLine");
+        line.classList.add("graphLineB");
         line.setAttribute("x1", passed[0]);
         line.setAttribute("y1", -((passed[1] * 100) - 150));
         passed[0] = i * 4;
