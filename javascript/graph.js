@@ -23,7 +23,7 @@
     for (let i = 0; i < 130; i++) {
         let title = document.createElement("title");
         title.innerHTML = equation(i / 10);
-        document.getELementById(`B${i}`).appendChild(title);
+        document.getElementById(`B${i}`).appendChild(title);
     }
 
     function equationTwo(x) {
