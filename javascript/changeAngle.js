@@ -46,7 +46,7 @@ function changeAngle() {
         line.setAttribute("x2", ((angle / Math.PI) * 125) + 250);
 
         // change the speed and heading of the robot information
-        document.getElementById("heading").innerHTML = angle;
+        document.getElementById("heading").innerHTML = Math.round(angle * 1000) / 1000;
         document.getElementById("speed").innerHTML = Math.round(speed * 100);
 
         document.getElementById("ex").innerHTML = "angle: " + angle + " speed: " + speed + " x: " + centerX + " y: " + centerY;
