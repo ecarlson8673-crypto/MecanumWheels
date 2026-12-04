@@ -32,7 +32,7 @@
             <rect class="wheelFLBR" width="46" height="96" x="2" y="2" />
         </svg>
         <svg id="graph" width="500" height="300" xmls="http://www.w3.org/2000/svg" viewBox="0 0 500 300">
-            <rect id="graphBack" width="500" height="300" x="0" y="0" onmouseover="test()" />
+            <rect id="graphBack" width="500" height="300" x="0" y="0" />
             <line class="axis" x1="0" y1="150" x2="500" y2="150"></line>
             <line class="axis" x1="251.5" y1="0" x2="251.5" y2="300" />
             <line class="PI" x1="126" y1="0" x2="126" y2="300" />
@@ -60,10 +60,6 @@
 
         // if the mouse if down on angle
         var mouseDown = false;
-
-        function test() {
-            document.getElementById("ex").innerHTML = "works";
-        }
     </script>
     <script src="javascript/changeAngle.js"></script>
     <script src="javascript/moveWheels.js"></script>

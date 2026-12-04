@@ -18,12 +18,8 @@
         line.setAttribute("x2", passed[0]);
         line.setAttribute("y2", -((passed[1] * 100) - 150));
         line.id = `B${i}`;
+        line.onmouseover = displayAmount;
         document.getElementById("graph").appendChild(line);
-    }
-    for (let i = 0; i < 130; i++) {
-        let title = document.createElementNS("http://www.w3.org/2000/svg", "title");
-        title.innerHTML = equationB(i / 10);
-        document.getElementById(`B${i}`).appendChild(title);
     }
 
     function equationR(x) {
@@ -45,9 +41,8 @@
         line.id = `R${i}`;
         document.getElementById("graph").appendChild(line);
     }
-    for (let i = 0; i < 130; i++) {
-        let title = document.createElementNS("http://www.w3.org/2000/svg", "title");
-        title.innerHTML = equationR(i / 10);
-        document.getElementById(`R${i}`).appendChild(title);
+
+    function displayAmount(i) {
+        document.getElementById("ex").innerHTML = i.currentTarget.id;
     }
 }
