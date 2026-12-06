@@ -60,7 +60,6 @@
         currentMouseX = mouseX;
         currentMouseY = mouseY;
         document.getElementById("coords").innerHTML = "(" + (Math.round(((x * 10) - 63) * 2 * Math.PI / 63 * 1000) / 1000) + ", " + (Math.round(amount * 1000) / 1000) + ")";
-        document.getElementById("ex").innerHTML = "(" + (Math.round(((x * 10) - 63) * 2 * Math.PI / 63 * 1000) / 1000) + ", " + (Math.round(amount * 1000) / 1000) + ")";
     }
 
     // use setInterval to delay removing coords
