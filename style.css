@@ -157,21 +157,25 @@
 }
 #vectorFR {
     position: absolute;
-    left: calc(50% - 75px);
+    left: calc(50% - 65px);
     top: calc(50% - 70px);
+    transform: rotate(225deg);
 }
 #vectorBL {
     position: absolute;
     right: calc(50% + 335px);
     top: calc(50% + 170px);
+    transform: rotate(225deg);
 }
 #vectorFL {
     position: absolute;
     right: calc(50% + 335px);
     top: calc(50% - 70px);
+    transform: rotate(135deg);
 }
 #vectorBR {
     position: absolute;
     left: calc(50% - 65px);
     top: calc(50% + 170px);
+    transform: rotate(135deg);
 }
