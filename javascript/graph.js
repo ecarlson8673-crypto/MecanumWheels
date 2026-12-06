@@ -45,11 +45,12 @@
 
     function displayAmount(i) {
         let amount = String(i.currentTarget.id);
+        let x = Number(amount.replace("B", "").replace("R", "") / 10);
         if (amount.includes("B")) {
-            amount = equationB(Number(amount.replace("B", "")) / 10);
+            amount = equationB(x);
         } else {
-            amount = equationR(Number(amount.replace("R", "")) / 10);
+            amount = equationR(x);
         }
-        document.getElementById("ex").innerHTML = amount;
+        document.getElementById("ex").innerHTML = "(" + x + ", " + Math.round(amount * 1000) / 1000 ")";
     }
 }
