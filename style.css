@@ -115,11 +115,11 @@
 }
 .graphLineR {
     stroke: rgb(255, 80, 80);
-    stroke-width: 2;
+    stroke-width: 3;
 }
 .graphLineB {
     stroke: rgb(80, 80, 255);
-    stroke-width: 2;
+    stroke-width: 3;
 }
 .PI {
     stroke: rgb(100, 100, 100);
@@ -139,6 +139,12 @@
     left: calc(50% + 15px);
     top: calc(50% + 40px);
     transform: rotate(90deg);
+}
+#coords {
+    position: absolute;
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    border-radius: 10%;
 }
 
 .arrow {

@@ -57,11 +57,13 @@
         </svg>
         <div id="graphLable">
             <div id="xAxis">Heading (in Radians)</div>
-            <div id="yAxis">Speed</div>
+            <div id="yAxis">Speed (in Percent)</div>
         </div>
+        <div id="coords"></div>
         <div id="ex" style="position: absolute; top: 500px;"></div>
     </body>
     <script>
+        document.getElementById("coords").style.display = "none";
         // global variable
         // the angle the robot is set to go in radians
         var angle = 0;

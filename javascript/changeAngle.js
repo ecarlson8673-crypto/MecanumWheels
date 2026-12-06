@@ -17,6 +17,7 @@ document.addEventListener("mousemove", moveMouse);
 function moveMouse(event) {
     mouseX = event.clientX;
     mouseY = event.clientY;
+    document.getElementById("coords").style.display = "none";
 }
 
 // change the angle is the mouse is down
@@ -52,6 +53,6 @@ function changeAngle() {
         document.getElementById("blueSpeed").innerHTML = Math.round(equationB(angle) * 100);
 
         // change the forces on the wheels
-        
+
     }
 }

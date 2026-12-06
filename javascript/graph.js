@@ -51,6 +51,10 @@
         } else {
             amount = equationR(x);
         }
+        document.getElementById("coords").style.display = "";
+        document.getElementById("coords").style.left = mouseX;
+        document.getElementById("coords").style.top = mouseY;
+        document.getElementById("coords").innerHTML = "(" + (((x * 10) - 63) * Math.PI / 63) + ", " + (Math.round(amount * 1000) / 1000) + ")";
         document.getElementById("ex").innerHTML = "(" + (((x * 10) - 63) * Math.PI / 63) + ", " + (Math.round(amount * 1000) / 1000) + ")";
     }
 }
