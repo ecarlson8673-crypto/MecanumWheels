@@ -17,7 +17,7 @@ document.addEventListener("mousemove", moveMouse);
 function moveMouse(event) {
     mouseX = event.clientX;
     mouseY = event.clientY;
-    document.getElementById("coords").style.display = "none";
+    //document.getElementById("coords").style.display = "none";
 }
 
 // change the angle is the mouse is down
