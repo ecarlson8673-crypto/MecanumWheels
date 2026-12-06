@@ -140,3 +140,13 @@
     top: calc(50% + 40px);
     transform: rotate(90deg);
 }
+
+.arrow {
+    fill: rgb(200, 200, 200);
+    stroke: rgb(0, 0, 0);
+    stroke-width: 4;
+}
+#vectorFR {
+    position: absolute;
+    left: 50%;
+}
