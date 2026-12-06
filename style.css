@@ -136,7 +136,7 @@
 }
 #yAxis {
     position: absolute;
-    left: calc(50% - 20px);
+    left: calc(50% - 25px);
     top: calc(50% + 40px);
     transform: rotate(90deg);
 }
