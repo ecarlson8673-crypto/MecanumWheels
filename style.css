@@ -182,5 +182,5 @@
     left: calc(50% - 65px);
     top: calc(50% + 170px);
     transform-origin: top;
-    transform: rotate(45deg);/* 225 */
+    transform: rotate(225deg);/* 225 */
 }
