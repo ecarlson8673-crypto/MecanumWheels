@@ -69,5 +69,21 @@ function changeAngle() {
             document.getElementById("arrowBL").setAttribute("points", points);
             document.getElementById("vectorBL").style.transform = `rotate(${315}deg)`;
         }
+
+        if (FL_BR > 0) {
+            let x = FL_BR * 60;
+            let points = "10,2 20,2 20," + x + " 28," + x + " 15," + (x + 10) + " 2," + x + " 10," + x;
+            document.getElementById("arrowFL").setAttribute("points", points);
+            document.getElementById("vectorFL").style.transform = `rotate(${225}deg)`;
+            document.getElementById("arrowBR").setAttribute("points", points);
+            document.getElementById("vectorBR").style.transform = `rotate(${135}deg)`;
+        } else {
+            let x = -FL_BR * 60;
+            let points = "10,2 20,2 20," + x + " 28," + x + " 15," + (x + 10) + " 2," + x + " 10," + x;
+            document.getElementById("arrowFL").setAttribute("points", points);
+            document.getElementById("vectorFL").style.transform = `rotate(${45}deg)`;
+            document.getElementById("arrowBR").setAttribute("points", points);
+            document.getElementById("vectorBR").style.transform = `rotate(${45}deg)`;
+        }
     }
 }
