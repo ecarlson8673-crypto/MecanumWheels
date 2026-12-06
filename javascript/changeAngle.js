@@ -51,7 +51,15 @@ function changeAngle() {
         document.getElementById("redSpeed").innerHTML = Math.round(equationR(angle) * 100);
         document.getElementById("blueSpeed").innerHTML = Math.round(equationB(angle) * 100);
 
-        // change the forces on the wheels
+        // change the force vectors on the wheels
+        let FR_BL = Math.sin(angle + Math.PI*0.25);
+        let FL_BR = -Math.sin(angle - Math.PI*0.25);
+        if (FR_BL > 0) {
+            let x = 50;
+            let points = "10,2 20,2 20," + x + " 28," + x + " 15," + (x + 10) + " 2," + x + " 10," + x;
+            document.getElementById("arrowFR").setAttribute("points", points);
+        } else {
 
+        }
     }
 }
