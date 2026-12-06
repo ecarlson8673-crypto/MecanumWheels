@@ -154,21 +154,21 @@
 }
 #vectorFR {
     position: absolute;
-    left: calc(50% + 125px - 200px);
-    bottom: calc(50% + 20px);
+    left: calc(50% - 65px);
+    top: calc(50% - 20px);
 }
 #vectorBL {
     position: absolute;
-    right: calc(50% + 125px + 200px);
+    right: calc(50% + 335px);
     top: calc(50% + 170px);
 }
 #vectorFL {
     position: absolute;
-    right: calc(50% + 125px + 200px);
-    bottom: calc(50% + 20px);
+    right: calc(50% + 335px);
+    top: calc(50% - 20px);
 }
 #vectorBR {
     position: absolute;
-    left: calc(50% + 125px - 200px);
+    left: calc(50% - 65px);
     top: calc(50% + 170px);
 }
