@@ -45,7 +45,7 @@
 
     function displayAmount(i) {
         let amount = String(i.currentTarget.id);
-        let x = Number(amount.replace("B", "").replace("R", "") / 10);
+        let x = Number(amount.replace("B", "").replace("R", "")) / 10;
         if (amount.includes("B")) {
             amount = equationB(x);
         } else {
