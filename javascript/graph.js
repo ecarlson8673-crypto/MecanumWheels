@@ -67,7 +67,7 @@
     setInterval(removeCoords, 100);
     function removeCoords() {
         // if mouse has moved clear the tooltop
-        if (currentMouseX == mouseX && currentMouseY == mouseY) {
+        if (currentMouseX != mouseX && currentMouseY != mouseY) {
             document.getElementById("coords").style.display = "none";
         }
     }
