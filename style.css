@@ -136,7 +136,7 @@
 }
 #yAxis {
     position: absolute;
-    left: calc(50% + 15px);
+    left: calc(50% + 5px);
     top: calc(50% + 40px);
     transform: rotate(90deg);
 }
@@ -154,21 +154,21 @@
 }
 #vectorFR {
     position: absolute;
-    left: calc(50% + 125px - 175px);
+    left: calc(50% + 125px - 200px);
     bottom: calc(50% + 20px);
 }
 #vectorBL {
     position: absolute;
-    right: calc(50% + 125px + 225px);
+    right: calc(50% + 125px + 200px);
     top: calc(50% + 170px);
 }
 #vectorFL {
     position: absolute;
-    right: calc(50% + 125px + 225px);
+    right: calc(50% + 125px + 200px);
     bottom: calc(50% + 20px);
 }
 #vectorBR {
     position: absolute;
-    left: calc(50% + 125px - 175px);
+    left: calc(50% + 125px - 200px);
     top: calc(50% + 170px);
 }

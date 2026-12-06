@@ -4,34 +4,20 @@
     <link rel="stylesheet" href="style.css">
     <title>The Math of Mecanum wheels</title>
     <body>
-        <div id="forceVectors">
-            <svg id="vectorFR" width="30" height="75" xmls="http://www.w3.org/2000/svg" viewBox="0 0 30 75">
-                <polygon id="arrowFR" class="arrow" points="10,2 20,2 20,60 28,60 15,70 2,60 10,60"></polygon>
-            </svg>
-            <svg id="vectorBL" width="30" height="75" xmls="http://www.w3.org/2000/svg" viewBox="0 0 30 75">
-                <polygon id="arrowFR" class="arrow" points="10,2 20,2 20,60 28,60 15,70 2,60 10,60"></polygon>
-            </svg>
-            <svg id="vectorFL" width="30" height="75" xmls="http://www.w3.org/2000/svg" viewBox="0 0 30 75">
-                <polygon id="arrowFR" class="arrow" points="10,2 20,2 20,60 28,60 15,70 2,60 10,60"></polygon>
-            </svg>
-            <svg id="vectorBR" width="30" height="75" xmls="http://www.w3.org/2000/svg" viewBox="0 0 30 75">
-                <polygon id="arrowFR" class="arrow" points="10,2 20,2 20,60 28,60 15,70 2,60 10,60"></polygon>
-            </svg>
-        </div>
         <div id="circle"></div>
         <svg id="lineContainer" width="150" height="150" xmlns="http://www.w3.org/2000/svg">
             <title>Drag the line around to change the speed and direction of the robot.</title>
             <line id="line" x1="75" y1="75" x2="75" y2="0" />
         </svg>
         <div id="center"></div>
-
+        
         <div id="information">
             <div id="headingContainer">Heading: <span id="heading">0</span> Radians</div>
             <div id="speedContainer">Speed: <span id="speed">100</span>%</div>
             <div id="blueWheels">Blue Wheels Speed: <span id="blueSpeed">71</span>%</div>
             <div id="redWheels">Red Wheels Speed: <span id="redSpeed">71</span>%</div>
         </div>
-
+        
         <div id="robot"></div>
         <svg id="FL" width="50" height="100" xmls="http://www.w3.org/2000/svg" viewBox="0 0 50 100">
             <rect class="wheelFLBR" width="46" height="96" x="2" y="2" />
@@ -61,6 +47,20 @@
         </div>
         <div id="coords"></div>
         <div id="ex" style="position: absolute; top: 500px;"></div>
+        <div id="forceVectors">
+            <svg id="vectorFR" width="30" height="75" xmls="http://www.w3.org/2000/svg" viewBox="0 0 30 75">
+                <polygon id="arrowFR" class="arrow" points="10,2 20,2 20,60 28,60 15,70 2,60 10,60"></polygon>
+            </svg>
+            <svg id="vectorBL" width="30" height="75" xmls="http://www.w3.org/2000/svg" viewBox="0 0 30 75">
+                <polygon id="arrowFR" class="arrow" points="10,2 20,2 20,60 28,60 15,70 2,60 10,60"></polygon>
+            </svg>
+            <svg id="vectorFL" width="30" height="75" xmls="http://www.w3.org/2000/svg" viewBox="0 0 30 75">
+                <polygon id="arrowFR" class="arrow" points="10,2 20,2 20,60 28,60 15,70 2,60 10,60"></polygon>
+            </svg>
+            <svg id="vectorBR" width="30" height="75" xmls="http://www.w3.org/2000/svg" viewBox="0 0 30 75">
+                <polygon id="arrowFR" class="arrow" points="10,2 20,2 20,60 28,60 15,70 2,60 10,60"></polygon>
+            </svg>
+        </div>
     </body>
     <script>
         document.getElementById("coords").style.display = "none";
