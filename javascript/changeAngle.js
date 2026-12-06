@@ -65,9 +65,9 @@ function changeAngle() {
             let x = FR_BL * 60;
             let points = "10,2 20,2 20," + x + " 28," + x + " 15," + (x + 10) + " 2," + x + " 10," + x;
             document.getElementById("arrowFR").setAttribute("points", points);
-            document.getElementById("vectorFR").style.transform = `rotate(${135}deg)`;
+            document.getElementById("vectorFR").style.transform = `rotate(${315}deg)`;
             document.getElementById("arrowBL").setAttribute("points", points);
-            document.getElementById("vectorBL").style.transform = `rotate(${135}deg)`;
+            document.getElementById("vectorBL").style.transform = `rotate(${315}deg)`;
         }
     }
 }
