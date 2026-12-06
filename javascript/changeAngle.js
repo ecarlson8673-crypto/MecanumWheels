@@ -53,15 +53,14 @@ function changeAngle() {
 
         // change the force vectors on the wheels
         let FR_BL = Math.sin(angle + Math.PI*0.25);
-        if (Math.round(FR_BL / 1000) * 1000 > 0) {
+        if (Math.round(FR_BL * 1000) / 1000 > 0) {
             let x = FR_BL * 60;
             let points = "10,2 20,2 20," + x + " 28," + x + " 15," + (x + 10) + " 2," + x + " 10," + x;
             document.getElementById("arrowFR").setAttribute("points", points);
             document.getElementById("vectorFR").style.transform = `rotate(${135}deg)`;
             document.getElementById("arrowBL").setAttribute("points", points);
             document.getElementById("vectorBL").style.transform = `rotate(${135}deg)`;
-            document.getElementById("ex").innerHTML = points;
-        } else if (Math.round(FR_BL / 1000) * 1000 < 0) {
+        } else if (Math.round(FR_BL * 1000) / 1000 < 0) {
             let x = -FR_BL * 60;
             let points = "10,2 20,2 20," + x + " 28," + x + " 15," + (x + 10) + " 2," + x + " 10," + x;
             document.getElementById("arrowFR").setAttribute("points", points);
