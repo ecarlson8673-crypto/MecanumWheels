@@ -50,5 +50,8 @@ function changeAngle() {
         document.getElementById("speed").innerHTML = Math.round(speed * 100);
         document.getElementById("redSpeed").innerHTML = Math.round(equationR(angle) * 100);
         document.getElementById("blueSpeed").innerHTML = Math.round(equationB(angle) * 100);
+
+        // change the forces on the wheels
+        
     }
 }
