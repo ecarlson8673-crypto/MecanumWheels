@@ -157,8 +157,8 @@
 }
 #vectorFR {
     position: absolute;
-    left: calc(50% - 65px);
-    top: calc(50% - 20px);
+    left: calc(50% - 75px);
+    top: calc(50% - 70px);
 }
 #vectorBL {
     position: absolute;
@@ -168,7 +168,7 @@
 #vectorFL {
     position: absolute;
     right: calc(50% + 335px);
-    top: calc(50% - 20px);
+    top: calc(50% - 70px);
 }
 #vectorBR {
     position: absolute;
