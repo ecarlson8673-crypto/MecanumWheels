@@ -53,7 +53,7 @@ function changeAngle() {
 
         // change the force vectors on the wheels
         let FR_BL = Math.sin(angle + Math.PI*0.25);
-        if (FR_BL > 0) {
+        if (Math.round(FR_BL / 1000) * 1000 > 0) {
             let x = FR_BL * 60;
             let points = "10,2 20,2 20," + x + " 28," + x + " 15," + (x + 10) + " 2," + x + " 10," + x;
             document.getElementById("arrowFR").setAttribute("points", points);
@@ -61,7 +61,7 @@ function changeAngle() {
             document.getElementById("arrowBL").setAttribute("points", points);
             document.getElementById("vectorBL").style.transform = `rotate(${135}deg)`;
             document.getElementById("ex").innerHTML = points;
-        } else if (FR_BL < 0) {
+        } else if (Math.round(FR_BL / 1000) * 1000 < 0) {
             let x = -FR_BL * 60;
             let points = "10,2 20,2 20," + x + " 28," + x + " 15," + (x + 10) + " 2," + x + " 10," + x;
             document.getElementById("arrowFR").setAttribute("points", points);
@@ -74,14 +74,14 @@ function changeAngle() {
         }
         
         let FL_BR = -Math.sin(angle - Math.PI*0.25);
-        if (FL_BR > 0) {
+        if (Math.round(FL_BR * 1000) / 1000 > 0) {
             let x = FL_BR * 60;
             let points = "10,2 20,2 20," + x + " 28," + x + " 15," + (x + 10) + " 2," + x + " 10," + x;
             document.getElementById("arrowFL").setAttribute("points", points);
             document.getElementById("vectorFL").style.transform = `rotate(${225}deg)`;
             document.getElementById("arrowBR").setAttribute("points", points);
             document.getElementById("vectorBR").style.transform = `rotate(${225}deg)`;
-        } else if (FL_BR < 0) {
+        } else if (Math.round(FL_BR * 1000) / 1000 < 0) {
             let x = -FL_BR * 60;
             let points = "10,2 20,2 20," + x + " 28," + x + " 15," + (x + 10) + " 2," + x + " 10," + x;
             document.getElementById("arrowFL").setAttribute("points", points);
