@@ -147,7 +147,7 @@
     background-color: rgb(0, 0, 0);
     color: rgb(255, 255, 255);
     border-radius: 10px;
-    margin: 10px;
+    padding: 10px;
 }
 
 .arrow {
@@ -159,23 +159,27 @@
     position: absolute;
     left: calc(50% - 65px);
     top: calc(50% - 70px);
+    transform-origin: top left;
     transform: rotate(225deg);
 }
 #vectorBL {
     position: absolute;
     right: calc(50% + 335px);
     top: calc(50% + 170px);
+    transform-origin: top left;
     transform: rotate(225deg);
 }
 #vectorFL {
     position: absolute;
     right: calc(50% + 335px);
     top: calc(50% - 70px);
+    transform-origin: top left;
     transform: rotate(135deg);
 }
 #vectorBR {
     position: absolute;
     left: calc(50% - 65px);
     top: calc(50% + 170px);
+    transform-origin: top left;
     transform: rotate(135deg);
 }

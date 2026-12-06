@@ -1,6 +1,6 @@
 // move the line on the circle to change the angle of the bot is moving at
-document.addEventListener("mousedown", changeDown);
-function changeDown() {
+document.addEventListener("mousedown", mouseDown);
+function mouseDown() {
     // get the position of the mouse relative to the circle
     if (mouseX > 20 && mouseX < 170 && mouseY > 20 && mouseY < 170) {
         mouseDown = true;
@@ -17,7 +17,6 @@ document.addEventListener("mousemove", moveMouse);
 function moveMouse(event) {
     mouseX = event.clientX;
     mouseY = event.clientY;
-    //document.getElementById("coords").style.display = "none";
 }
 
 // change the angle is the mouse is down

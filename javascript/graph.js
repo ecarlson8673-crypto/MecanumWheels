@@ -43,6 +43,9 @@
         document.getElementById("graph").appendChild(line);
     }
 
+    // the position of the mouse to check if it has moved
+    let currentMouseX;
+    let currentMouseY;
     function displayAmount(i) {
         let amount = String(i.currentTarget.id);
         let x = Number(amount.replace("B", "").replace("R", "")) / 10;
@@ -52,9 +55,20 @@
             amount = equationR(x);
         }
         document.getElementById("coords").style.display = "";
-        document.getElementById("coords").style.left = `${mouseX}px`;
-        document.getElementById("coords").style.top = `${mouseY}px`;
+        document.getElementById("coords").style.left = `${mouseX - 10}px`;
+        document.getElementById("coords").style.top = `${mouseY + 20}px`;
+        currentMouseX = mouseX;
+        currentMouseY = mouseY;
         document.getElementById("coords").innerHTML = "(" + (Math.round(((x * 10) - 63) * Math.PI / 63 * 1000) / 1000) + ", " + (Math.round(amount * 1000) / 1000) + ")";
         document.getElementById("ex").innerHTML = "(" + (Math.round(((x * 10) - 63) * Math.PI / 63 * 1000) / 1000) + ", " + (Math.round(amount * 1000) / 1000) + ")";
+    }
+
+    // use setInterval to delay removing coords
+    setInterval(removeCoords, 100);
+    function removeCoords() {
+        // if mouse has moved clear the tooltop
+        if (currentMouseX == mouseX && currentMouseY == mouseY) {
+            document.getElementById("coords").style.display = "none";
+        }
     }
 }
