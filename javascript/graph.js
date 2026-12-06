@@ -51,6 +51,6 @@
         } else {
             amount = equationR(x);
         }
-        document.getElementById("ex").innerHTML = "(" + x + ", " + (Math.round(amount * 1000) / 1000) + ")";
+        document.getElementById("ex").innerHTML = "(" + (x * 10) + ", " + (Math.round(amount * 1000) / 1000) + ")";
     }
 }
