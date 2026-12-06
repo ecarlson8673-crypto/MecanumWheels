@@ -142,9 +142,12 @@
 }
 #coords {
     position: absolute;
+    left: 0px;
+    top: 0px;
     background-color: rgb(0, 0, 0);
     color: rgb(255, 255, 255);
-    border-radius: 10%;
+    border-radius: 10px;
+    margin: 3px;
 }
 
 .arrow {

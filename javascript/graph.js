@@ -52,9 +52,9 @@
             amount = equationR(x);
         }
         document.getElementById("coords").style.display = "";
-        document.getElementById("coords").style.left = mouseX;
-        document.getElementById("coords").style.top = mouseY;
-        document.getElementById("coords").innerHTML = "(" + (((x * 10) - 63) * Math.PI / 63) + ", " + (Math.round(amount * 1000) / 1000) + ")";
-        document.getElementById("ex").innerHTML = "(" + (((x * 10) - 63) * Math.PI / 63) + ", " + (Math.round(amount * 1000) / 1000) + ")";
+        document.getElementById("coords").style.left = `${mouseX}px`;
+        document.getElementById("coords").style.top = `${mouseY}px`;
+        document.getElementById("coords").innerHTML = "(" + (Math.round(((x * 10) - 63) * Math.PI / 63 * 1000) / 1000) + ", " + (Math.round(amount * 1000) / 1000) + ")";
+        document.getElementById("ex").innerHTML = "(" + (Math.round(((x * 10) - 63) * Math.PI / 63 * 1000) / 1000) + ", " + (Math.round(amount * 1000) / 1000) + ")";
     }
 }
