@@ -23,4 +23,4 @@ The arrows on the wheels show the force the wheels are applying on the ground. Y
 
 # Ready to try the program?
 
-Run the it here: https://ecarlson8673-crypto.github.io/MecanumWheels/
+Run the program here: https://ecarlson8673-crypto.github.io/MecanumWheels/
