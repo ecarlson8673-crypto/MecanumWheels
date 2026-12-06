@@ -158,29 +158,29 @@
 }
 #vectorFR {
     position: absolute;
-    left: calc(50% - 65px);
-    top: calc(50% - 70px);
-    transform-origin: top;
-    transform: rotate(135deg);
-}
-#vectorBL {
-    position: absolute;
-    right: calc(50% + 335px);
-    top: calc(50% + 170px);
-    transform-origin: top;
-    transform: rotate(135deg);
-}
-#vectorFL {
-    position: absolute;
     right: calc(50% + 335px);
     top: calc(50% - 70px);
     transform-origin: top;
     transform: rotate(225deg);
 }
-#vectorBR {
+#vectorBL {
     position: absolute;
     left: calc(50% - 65px);
     top: calc(50% + 170px);
     transform-origin: top;
-    transform: rotate(225deg);/* 225 */
+    transform: rotate(225deg);
+}
+#vectorFL {
+    position: absolute;
+    left: calc(50% - 65px);
+    top: calc(50% - 70px);
+    transform-origin: top;
+    transform: rotate(135deg);
+}
+#vectorBR {
+    position: absolute;
+    right: calc(50% + 335px);
+    top: calc(50% + 170px);
+    transform-origin: top;
+    transform: rotate(135deg);
 }
