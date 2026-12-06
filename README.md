@@ -3,7 +3,7 @@ Mecanum wheels have rollers on the outsides of the wheels mounted at a 45 degree
 
 ![Mecanum wheels](images/images.jpg)
 
-# Why
+# Why I made this Project
 I created this project to ananyze how mecanum wheels work. When the robot moves at different angles or headings, the rollers also move, complicating the math behind the movement. This project shows how much each wheel has to move to move the robot at any heading.
 
 # The Heading of the Robot
